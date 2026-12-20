@@ -4,5 +4,4 @@ index.php
 themes/index.php
 plugins/*
 !plugins/techub-core
-config.bat
 node_modules
